@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <div class="page">
+        <video src="v1.mp4" id="vid" autoplay muted loop></video>
+    <div class="main" id="main">
+
+
+
+       <div class="modemain">
+         <div class="mode">
+            <button id="bm1" onclick="dark()"><i class="fa-solid fa-moon"></i></button>
+            <button id="bm2" onclick="light()"><i class="fa-solid fa-sun"></i></button>
+        </div>
+       </div>
+
+        <h1>Dice Game</h1>
+        <h2 id="win"></h2>
+        <h2>You have to make <span id="val">_</span> in 10 chances to win</h2>
+        <h3>Remaining chances : <span id="count">_</span></h3>
+        <div class="image">
+            <img src="1.png" alt="" id="img1">
+            <img src="1.png" alt="" id="img2">
+            
+        </div>
+
+        <div class="btn">
+            <button onclick="win()" id="b1">Click for Win Number</button>
+            <button onclick="roll()" id="b2">Roll</button>
+            <button onclick="reset()" id="b3">Reset</button>
+        </div>
+    </div>
+    </div>
+    <script src="scrip.js"></script>
+</body>
+</html>
